@@ -8,7 +8,7 @@ Buka terminal (cmd/PowerShell/Git Bash), lalu jalankan:
 
 ```bash
 git clone https://github.com/amelianiisrina/Tugas_Auth_Breeze
-cd auth-breeze
+cd Tugas_Auth_Breeze
 ```
 
 ### 2. Install Dependency
@@ -28,7 +28,7 @@ npm install
 
 ### 5. Konfigurasi Database
 
-Buat database MySQL baru, kemudian sesuaikan konfigurasi database file .env.
+Buat database MySQL baru. Lalu edit file .env pada bagian database:
 
 ```env
 DB_DATABASE=auth_db
@@ -48,7 +48,7 @@ DB_PASSWORD=
 
 *Terminal 2:*
 
-`npm run dev`
+`npm run dev` (untuk menjalankan Vite asset blunder)
 
 Aplikasi dapat diakses melalui 
 
