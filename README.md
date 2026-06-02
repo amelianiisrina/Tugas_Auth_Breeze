@@ -20,7 +20,7 @@ npm install
 
 ### 3. Buat File Environment
 
-`cp .env.example .env`
+`copy .env.example .env`
    
 ### 4. Generate Application Key
 
